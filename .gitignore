@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+.turbo/
+*.db
+*.db-journal
+terraform-states/
+.terraform/
+*.tfstate
+*.tfstate.backup
+.env
+.env.local
+**/.env
+.platform-secrets
